@@ -1,0 +1,23 @@
+# 🌟 Hand Gesture Particle Simulation
+
+An interactive computer vision project built with **Python**, **OpenCV**, and **MediaPipe**. It tracks your hands in real-time via webcam and lets you manipulate a dynamic particle system (1,500 particles!) using simple finger gestures like pinching or forming fists.
+
+---
+
+## ✨ Features
+
+- **Real-Time Hand Tracking:** Powered by MediaPipe's robust `HandLandmarker` task model.
+- **Dynamic Particle System:** Features 1,500 independent particles that respond organically to hand movements.
+- **Interactive Gestures:** 
+  - **Attract/Repel Modes:** Distance-based logic calculates proximity between your index fingertip and thumb tip to switch behaviors.
+  - **Visual Feedback:** Color-coded tracking circles on your fingertips (Green for fist/attract, Red for open hand/repel).
+- **Multi-Hand Support:** Capable of tracking up to 2 hands simultaneously.
+
+---
+
+## 🛠️ Prerequisites & Dependencies
+
+Make sure you have Python installed, then install the required libraries:
+
+```bash
+pip install opencv-python mediapipe numpy
